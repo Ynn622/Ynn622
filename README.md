@@ -1,16 +1,33 @@
-## Hi there 👋
+<div align="center"> 
+  
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=27&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&repeat=true&random=false&width=650&height=70&lines=%3E+Ynn622+%7C+Software+Engineer;%3E+Building+AI+%26+Web+Applications" alt="Typing SVG" />
 
-<!--
-**Ynn622/Ynn622** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+</div>
 
-Here are some ideas to get you started:
+### About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```swift
+let developer = [
+    "name": "Ynn622",
+    "role": "Software Engineer",
+    "focus": "Applications, Full-Stack Development",
+    "motto": "每天都在寫 code..."
+]
+```
+
+### Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,swift,vue,fastapi,flutter,dart,js,git,firebase,supabase&perline=10" />
+
+</div>
+
+### GitHub Stats
+
+<div align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Ynn622&theme=transparent&hide_border=true&date_format=%5BY.%5Dn.j"
+    alt="GitHub Streak"
+  />
+</div>
