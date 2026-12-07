@@ -11,7 +11,7 @@ let developer = [
     "name": "Ynn622",
     "role": "Software Engineer",
     "focus": "Applications, Full-Stack Development",
-    "motto": "每天都在寫 code..."
+    "motto": "「Hello, World! 今天繼續加油！」"
 ]
 ```
 
